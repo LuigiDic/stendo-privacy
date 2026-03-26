@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stendo? / Dry Day? — Privacy Policy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.7; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-size: 28px; margin-bottom: 8px; color: #fff; }
+  h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #4ade80; }
+  h3 { font-size: 16px; margin-top: 20px; margin-bottom: 8px; color: #fbbf24; }
+  p, li { font-size: 15px; margin-bottom: 8px; color: #b0b0b0; }
+  ul { padding-left: 20px; }
+  a { color: #4ade80; }
+  .lang-switch { text-align: center; margin-bottom: 32px; }
+  .lang-switch a { display: inline-block; padding: 8px 20px; margin: 0 8px; border: 1px solid #333; border-radius: 8px; text-decoration: none; color: #999; }
+  .lang-switch a.active { border-color: #4ade80; color: #4ade80; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #222; font-size: 14px; }
+  th { color: #999; }
+  hr { border: none; border-top: 1px solid #222; margin: 32px 0; }
+  .footer { text-align: center; color: #555; font-size: 13px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="lang-switch">
+    <a href="#" id="btn-it" class="active" onclick="switchLang('it')">🇮🇹 Italiano</a>
+    <a href="#" id="btn-en" onclick="switchLang('en')">🇬🇧 English</a>
+  </div>
+
+  <!-- ITALIAN -->
+  <div id="lang-it" class="section active">
+    <h1>Privacy Policy — Stendo?</h1>
+    <p class="meta">Data di efficacia: 26 marzo 2026 · Ultimo aggiornamento: 26 marzo 2026</p>
+
+    <h2>Introduzione</h2>
+    <p>Stendo? ("l'App") è sviluppata da Luigi Dicataldo ("lo Sviluppatore"). Analizza le condizioni meteo per aiutarti a decidere se stendere il bucato all'aperto. La tua privacy è importante: questa policy spiega in modo trasparente quali dati vengono utilizzati e come.</p>
+
+    <h2>Dati raccolti e finalità</h2>
+    <h3>Posizione geografica</h3>
+    <ul>
+      <li><strong>Cosa</strong>: coordinate GPS del dispositivo (latitudine e longitudine)</li>
+      <li><strong>Perché</strong>: per ottenere le previsioni meteo della tua zona</li>
+      <li><strong>Come</strong>: le coordinate vengono inviate direttamente all'API meteo Open-Meteo. Non vengono mai archiviate su server esterni né condivise con terze parti per profilazione</li>
+      <li><strong>Controllo</strong>: puoi revocare il permesso di localizzazione in qualsiasi momento dalle Impostazioni del dispositivo</li>
+    </ul>
+    <h3>Ricerche di località</h3>
+    <ul>
+      <li><strong>Cosa</strong>: testo di ricerca per trovare città</li>
+      <li><strong>Dove viene inviato</strong>: all'API Photon (Komoot), basata su OpenStreetMap</li>
+      <li><strong>Nessun dato personale</strong>: vengono inviate solo le parole cercate, senza identificativi del dispositivo</li>
+    </ul>
+    <h3>Dati archiviati localmente</h3>
+    <ul>
+      <li><strong>Cosa</strong>: luoghi preferiti, impostazioni, dati meteo in cache, sessioni di asciugatura</li>
+      <li><strong>Dove</strong>: esclusivamente sul tuo dispositivo tramite AsyncStorage</li>
+      <li><strong>Condivisione</strong>: questi dati non lasciano mai il tuo dispositivo</li>
+    </ul>
+
+    <h2>Dati NON raccolti</h2>
+    <p>Stendo? <strong>non</strong> raccoglie, archivia o trasmette:</p>
+    <ul>
+      <li>Informazioni personali identificabili (nome, email, telefono)</li>
+      <li>Dati di account (non esiste registrazione né login)</li>
+      <li>Dati analitici o di utilizzo</li>
+      <li>Identificatori pubblicitari</li>
+      <li>Dati di tracciamento tra app</li>
+      <li>Contatti, foto o altri dati del dispositivo</li>
+    </ul>
+
+    <h2>Servizi di terze parti</h2>
+    <table>
+      <tr><th>Servizio</th><th>Scopo</th><th>Dati inviati</th></tr>
+      <tr><td>Open-Meteo</td><td>Previsioni meteo</td><td>Solo coordinate GPS</td></tr>
+      <tr><td>Photon (Komoot)</td><td>Ricerca località</td><td>Solo testo di ricerca</td></tr>
+    </table>
+    <p>Nessuno di questi servizi riceve identificativi personali, ID dispositivo o cookie di tracciamento dall'App.</p>
+
+    <h2>Notifiche push</h2>
+    <p>Le notifiche di Stendo? sono <strong>interamente locali</strong>: vengono generate e gestite direttamente sul tuo dispositivo. Non utilizziamo server push esterni né servizi di notifica di terze parti.</p>
+
+    <h2>Conservazione dei dati</h2>
+    <p>Tutti i dati dell'App sono archiviati esclusivamente sul tuo dispositivo. Per rimuoverli completamente, è sufficiente disinstallare l'App.</p>
+
+    <h2>Sicurezza</h2>
+    <p>Le comunicazioni con i servizi meteo e di geocoding avvengono tramite connessioni HTTPS crittografate. Nessun dato personale viene archiviato su server esterni.</p>
+
+    <h2>Privacy dei minori</h2>
+    <p>Stendo? non è destinata a minori di 13 anni e non raccoglie consapevolmente dati personali da minori. L'App non richiede registrazione e non raccoglie informazioni identificative da nessun utente.</p>
+
+    <h2>Diritti dell'utente (GDPR)</h2>
+    <p>Poiché Stendo? non raccoglie né archivia dati personali su server esterni, non esistono dati personali lato server da richiedere, modificare o eliminare. Tutti i dati risiedono sul tuo dispositivo e sono sotto il tuo completo controllo.</p>
+
+    <h2>Modifiche alla Privacy Policy</h2>
+    <p>Eventuali modifiche a questa policy verranno pubblicate su questa pagina con data aggiornata. Ti consigliamo di controllarla periodicamente.</p>
+
+    <h2>Contatti</h2>
+    <p>Per domande o richieste riguardanti la privacy:</p>
+    <ul>
+      <li><strong>Email</strong>: <a href="mailto:luigidct@icloud.com">luigidct@icloud.com</a></li>
+      <li><strong>Sviluppatore</strong>: Luigi Dicataldo</li>
+    </ul>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="lang-en" class="section">
+    <h1>Privacy Policy — Dry Day?</h1>
+    <p class="meta">Effective date: March 26, 2026 · Last updated: March 26, 2026</p>
+
+    <h2>Introduction</h2>
+    <p>Dry Day? ("the App") is developed by Luigi Dicataldo ("the Developer"). It analyzes weather conditions to help you decide whether to hang your laundry outside to dry. Your privacy matters: this policy explains transparently what data is used and how.</p>
+
+    <h2>Data Collected and Purpose</h2>
+    <h3>Geographic location</h3>
+    <ul>
+      <li><strong>What</strong>: your device's GPS coordinates (latitude and longitude)</li>
+      <li><strong>Why</strong>: to retrieve weather forecasts for your area</li>
+      <li><strong>How</strong>: coordinates are sent directly to the Open-Meteo weather API. They are never stored on external servers or shared with third parties for profiling purposes</li>
+      <li><strong>Control</strong>: you can revoke location permission at any time from your device Settings</li>
+    </ul>
+    <h3>Location searches</h3>
+    <ul>
+      <li><strong>What</strong>: search text to find cities</li>
+      <li><strong>Where it's sent</strong>: to the Photon API (Komoot), based on OpenStreetMap</li>
+      <li><strong>No personal data</strong>: only search terms are sent, with no device identifiers</li>
+    </ul>
+    <h3>Locally stored data</h3>
+    <ul>
+      <li><strong>What</strong>: favorite locations, app settings, cached weather data, drying sessions</li>
+      <li><strong>Where</strong>: exclusively on your device via AsyncStorage</li>
+      <li><strong>Sharing</strong>: this data never leaves your device</li>
+    </ul>
+
+    <h2>Data NOT Collected</h2>
+    <p>Dry Day? does <strong>not</strong> collect, store, or transmit:</p>
+    <ul>
+      <li>Personally identifiable information (name, email, phone)</li>
+      <li>Account data (there is no registration or login)</li>
+      <li>Analytics or usage data</li>
+      <li>Advertising identifiers</li>
+      <li>Cross-app tracking data</li>
+      <li>Contacts, photos, or other device data</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr>
+      <tr><td>Open-Meteo</td><td>Weather forecasts</td><td>GPS coordinates only</td></tr>
+      <tr><td>Photon (Komoot)</td><td>Location search</td><td>Search text only</td></tr>
+    </table>
+    <p>None of these services receive personal identifiers, device IDs, or tracking cookies from the App.</p>
+
+    <h2>Push Notifications</h2>
+    <p>Dry Day? notifications are <strong>entirely local</strong>: they are generated and managed directly on your device. We do not use external push servers or third-party notification services.</p>
+
+    <h2>Data Retention</h2>
+    <p>All App data is stored exclusively on your device. To completely remove it, simply uninstall the App.</p>
+
+    <h2>Security</h2>
+    <p>Communications with weather and geocoding services use encrypted HTTPS connections. No personal data is stored on external servers.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Dry Day? is not directed at children under 13 and does not knowingly collect personal data from minors. The App requires no registration and collects no identifying information from any user.</p>
+
+    <h2>User Rights (GDPR)</h2>
+    <p>Since Dry Day? does not collect or store personal data on external servers, there is no server-side personal data to request, modify, or delete. All data resides on your device and is under your complete control.</p>
+
+    <h2>Changes to This Privacy Policy</h2>
+    <p>Any changes to this policy will be posted on this page with an updated date. We recommend checking it periodically.</p>
+
+    <h2>Contact</h2>
+    <p>For questions or requests regarding privacy:</p>
+    <ul>
+      <li><strong>Email</strong>: <a href="mailto:luigidct@icloud.com">luigidct@icloud.com</a></li>
+      <li><strong>Developer</strong>: Luigi Dicataldo</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    <hr>
+    <p>© 2026 Luigi Dicataldo — Stendo? / Dry Day?</p>
+  </div>
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.getElementById('btn-' + lang).classList.add('active');
+}
+</script>
+</body>
+</html>
